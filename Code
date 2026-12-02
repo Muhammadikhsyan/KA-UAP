@@ -28,7 +28,6 @@ def tangani_cluster_kosong(data, current_centroids, idx_kosong):
 
 
 def hitung_sse_dari_cluster(clusters, centroids):
-    """Menghitung Sum of Squared Errors (SSE) = Σ (x_i - c_i)^2 berdasarkan anggota cluster final."""
     sse = 0.0
     for j, anggota in enumerate(clusters):
         c_j = centroids[j]
